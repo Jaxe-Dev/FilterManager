@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <FilterManager.Preset>Preset</FilterManager.Preset>
+  <FilterManager.Presets>Presets</FilterManager.Presets>
+
+  <FilterManager.IntegratedPreset.Degradable>Degradeable</FilterManager.IntegratedPreset.Degradable>
+  <FilterManager.IntegratedPreset.Rottable>Rottable</FilterManager.IntegratedPreset.Rottable>
+
+  <FilterManager.Invert>Invert</FilterManager.Invert>
+  <FilterManager.NotApplicable>{0} is currently not applicable</FilterManager.NotApplicable>
+
+  <FilterManager.Use>Use this preset</FilterManager.Use>
+  <FilterManager.UseInverse>Use inverse of this preset</FilterManager.UseInverse>
+  <FilterManager.CheckAllowedOnly>Check allowed only</FilterManager.CheckAllowedOnly>
+  <FilterManager.UncheckAllowedOnly>Uncheck allowed only</FilterManager.UncheckAllowedOnly>
+
+  <FilterManager.Save>Save</FilterManager.Save>
+  <FilterManager.Overwrite>Overwrite with current</FilterManager.Overwrite>
+  <FilterManager.OverwriteConfirm>Overwrite preset "{0}"?</FilterManager.OverwriteConfirm>
+  <FilterManager.Delete>Delete</FilterManager.Delete>
+  <FilterManager.DeleteConfirm>Delete preset "{0}"?</FilterManager.DeleteConfirm>
+</LanguageData>

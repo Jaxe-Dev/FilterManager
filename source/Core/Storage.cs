@@ -23,7 +23,7 @@ public static class Storage
   private static readonly SortedDictionary<string, Preset> PresetsDictionary = new(StringComparer.OrdinalIgnoreCase);
   private static readonly SortedDictionary<string, Preset> IntegratedPresetsDictionary = new(StringComparer.OrdinalIgnoreCase);
 
-  public static IEnumerable<Preset> Presets => IntegratedPresetsDictionary.Values.Concat(PresetsDictionary.Values.OrderByDescending(static preset => preset.Integrated).ThenBy(static preset => preset.Name));
+  public static IEnumerable<Preset> Presets => IntegratedPresetsDictionary.Values.Concat(PresetsDictionary.Values.OrderByDescending(static preset => preset.Integrated).ThenBy(static preset => preset.Name, StringComparer.OrdinalIgnoreCase));
 
   private static void AddIntegrated()
   {
@@ -58,7 +58,7 @@ public static class Storage
     PresetWindow.FocusName(null);
   });
 
-  public static bool CanSave(string? name) => !string.IsNullOrWhiteSpace(name) && !IntegratedPresetsDictionary.ContainsKey(name!);
+  public static bool CanSave(string? name) => !string.IsNullOrWhiteSpace(name) && !IntegratedPresetsDictionary.ContainsKey(name);
 
   public static void Load()
   {

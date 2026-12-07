@@ -10,13 +10,13 @@ public static class Mod
 {
   public const string Id = "FilterManager";
   public const string Name = "Filter Manager";
-  public const string Version = "1.12"; // NEW
+  public const string Version = "1.12";
 
   public static readonly FileInfo ConfigFile = new(Path.Combine(GenFilePaths.ConfigFolderPath, Id, "Presets.xml"));
 
   static Mod()
   {
-    new Harmony(Id).PatchAll();
+    new Harmony(Id).PatchAll(typeof(Mod).Assembly);
 
     Storage.Load();
 
